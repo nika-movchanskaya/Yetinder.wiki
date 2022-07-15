@@ -4,7 +4,7 @@ There we can see a list of top 10 rated Yetis, also for each we have a button to
 
 ## Detail information
 Here we can see detail information of current Yeti, also we have 2 buttons to see his statistics or to vote for him.
-[https://drive.google.com/file/d/1RarjDogLvllqZdCYzQ4OUkeS_McYhZm_/view?usp=sharing](See screenshot)
+[See screenshot](https://drive.google.com/file/d/1RarjDogLvllqZdCYzQ4OUkeS_McYhZm_/view?usp=sharing)
 
 ## Statistics
 By default we see statistics of Yeti's rating in current month.
